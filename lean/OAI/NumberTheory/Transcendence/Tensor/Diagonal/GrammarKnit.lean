@@ -1,5 +1,4 @@
 module
-public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.Flavor
 
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk
@@ -21,7 +20,6 @@ See `Spec` for its use.
 noncomputable section
 
 namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal
-variable {flavor : Flavor} [Working flavor]
 
 /-- A knit on `b` terminals with an auxiliary index set `D`.
 Graphs can be assembled from its records by pairing sockets. In
@@ -181,7 +179,7 @@ def bundleValue (x : ∀ i, Fin (b i) → Bool) (j : ℤ) : ℝ :=
   ∑ c : ∀ i, (bundle i).Cfg (x i),
     let cost := ∑ i, (bundle i).cost (c i).rows
     if C.Accept j cost then
-      cash (C.exponent j cost) * ((∏ i, (bundle i).weight (c i).rows : ℤ) : ℝ)
+      (2:ℝ) ^ C.exponent j cost * ((∏ i, (bundle i).weight (c i).rows : ℤ) : ℝ)
     else 0
 
 end OAI.NumberTheory.Transcendence.Tensor.Diagonal

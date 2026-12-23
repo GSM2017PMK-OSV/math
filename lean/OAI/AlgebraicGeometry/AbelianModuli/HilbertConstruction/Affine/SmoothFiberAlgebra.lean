@@ -1,10 +1,6 @@
-module
-
-public import Mathlib.AlgebraicGeometry.Morphisms.SmoothFiber
+import Mathlib.AlgebraicGeometry.Morphisms.SmoothFiber
 
 /-! # Smooth Fiber Algebra -/
-
-public section
 
 namespace OAI.AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SmoothFiberAlgebra
 

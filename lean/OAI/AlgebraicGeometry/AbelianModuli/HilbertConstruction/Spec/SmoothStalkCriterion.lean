@@ -1,10 +1,6 @@
-module
-
-public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Stalk Criterion -/
-
-public section
 
 namespace OAI.AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.SmoothStalkCriterion
 

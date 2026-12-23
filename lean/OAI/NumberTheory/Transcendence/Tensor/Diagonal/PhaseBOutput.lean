@@ -28,7 +28,6 @@ we finally deduce phase B.
 noncomputable section
 
 namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal.Recut
-variable {flavor : Flavor} [Working flavor]
 
 open Classical
 
@@ -533,7 +532,7 @@ theorem fast : E.output.FastB := by
 end Stage
 
 /-- Second cut completed. -/
-theorem stepFlavor : CompressionImpliesPhaseB := by
+theorem assemblyStep : CompressionImpliesPhaseB := by
   intro h
   obtain ⟨T, hT⟩ := Stage.obtain_stage h
   refine ⟨T, ?_⟩
@@ -542,12 +541,5 @@ theorem stepFlavor : CompressionImpliesPhaseB := by
   refine ⟨E.output, E.small, E.fast, fun x => ?_⟩
   rw [E.value_eq]
   exact E.value_near x
-
-end OAI.NumberTheory.Transcendence.Tensor.Diagonal.Recut
-
-namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal.Recut
-
-theorem assemblyStep :
-    CompressionImpliesPhaseB := stepFlavor
 
 end OAI.NumberTheory.Transcendence.Tensor.Diagonal.Recut
